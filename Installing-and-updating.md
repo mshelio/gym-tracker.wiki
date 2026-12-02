@@ -8,7 +8,7 @@ Gym Tracker is a progressive web app (PWA). You install it from the browser, and
 2. Tap **Share** (the square with an arrow).
 3. Tap **Add to Home Screen**, then **Add**.
 
-Other browsers on iOS can't install web apps, so use Safari for this step.
+On iOS 16.4 and later, Chrome and Edge can do this too, from their own Share menu.
 
 ## Android
 
