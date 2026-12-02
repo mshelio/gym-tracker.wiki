@@ -27,6 +27,7 @@ The server mirrors the GitHub Pages path. ES modules don't load from `file://`.
 | `js/muscle-analytics.js`, `js/muscle-map-*.js`, `js/anatomy-paths.js` | Muscle volume, recovery and the SVG body map. |
 | `js/calendar.js` | Calendar events and adherence. |
 | `js/pickers.js`, `js/motion.js`, `js/theme.js`, `js/render.js` | Custom pickers, motion, theming and presentation helpers. |
+| `js/i18n.js`, `js/locales/` | Translations. `t("English text")` uses the English text as the key; `fr.js` and `ar.js` register the French and Arabic tables. Also plural forms, `Intl` number and date helpers, and `lang`/`dir` on `<html>`. A word with two meanings needs its own key ("Back" is the muscle; the button is "Back a step"). |
 | `js/pwa.js`, `sw.js` | Service worker registration, update checks and the versioned app-shell cache. |
 
 ### Persistence
@@ -52,6 +53,8 @@ node tests/pages-smoke.cjs                # the live site
 ```
 
 Playwright projects: `chromium`, `firefox`, `webkit`, `mobile-chromium` (Pixel 7) and `mobile-webkit` (iPhone 13). Firefox and WebKit run the `@cross-engine` tests, and mobile WebKit runs the `@mobile-webkit` tests. CI fails if a tag selects fewer tests than its minimum.
+
+**The first-run welcome:** a new profile opens on the welcome flow, which covers the app. `playwright.config.cjs` seeds `gt-welcome-v1` through `storageState` so every test starts past it, including tests that call `browser.newContext()`. `tests/browser/onboarding.spec.cjs` clears that state to test the welcome and the tour. `tests/pages-smoke.cjs` taps **Skip setup** on the live site.
 
 **WebKit reloads:** Playwright's WebKit build crashes on a second `page.reload()` after `history.pushState`. Use `reloadPage(page)` from `tests/browser/flow-helpers.cjs` in tests that reload more than once.
 

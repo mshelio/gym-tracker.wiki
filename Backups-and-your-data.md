@@ -10,6 +10,8 @@ That means:
 - **clearing site data or browsing history for the site deletes your log**,
 - on some phones, removing the home-screen app also removes its data.
 
+The colour theme and the language are saved on the device too, but they are not part of backups, so set them again on a new device.
+
 The app asks the browser to keep its storage. **Settings → Your data** shows whether that was granted.
 
 ## Exporting a backup
@@ -20,7 +22,7 @@ The app reminds you to back up after 30 days, or after 14 if the browser hasn't 
 
 ## Restoring or moving to a new device
 
-1. On the new device, open the app and go to **Settings → Data & Backups**.
+1. On the new device, open the app and go to **Settings → Data & Backups**. On a brand-new profile, the welcome's plan screen has a **Restore a backup** link that takes you there.
 2. Under **Restore a backup**, choose the file or paste its contents.
 3. Pick an **Import mode**:
    - **Merge with existing data** combines records by ID. Incoming records replace matching ones, and everything else is kept.

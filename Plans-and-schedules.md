@@ -6,7 +6,7 @@ A workout is a list of exercises with sets, a rep range and rest. In **Plan**:
 
 - **+ New workout** creates one. Search the exercise list as you type, or enter any name.
 - Each exercise row can be linked to the next for a superset, and can count reps, time or distance. See [[Advanced sets]].
-- The starter workouts are a good base to edit.
+- The starter workouts are a good base to edit. If you chose **Full body** or **Upper and lower** in the welcome, those workouts and their weekly schedule are already here, and you can change any of them.
 
 If you edit a workout while a session of it is in progress, the app protects your draft by working on a copy. A draft from an older version of a workout shows a notice with **Update to current template**, which keeps every set you've entered.
 

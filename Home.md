@@ -1,13 +1,13 @@
 # Gym Tracker
 
-Gym Tracker is a workout log for your phone. You plan your week, log every set and watch your progress, all without an account. Your data stays on your device and the app works offline.
+Gym Tracker is a workout log for your phone. You plan your week, log every set and watch your progress, all without an account. Your data stays on your device and the app works offline. It's available in English, French and Arabic.
 
 **[Open the app](https://mshelio.github.io/gym-tracker/)**
 
 ## Using the app
 
 - [[Installing and updating]]: put the app on your home screen and keep it current.
-- [[Getting started]]: your first workout in a few minutes.
+- [[Getting started]]: the welcome, the tour and your first workout in a few minutes.
 - [[Logging a workout]]: the session screen, sets, rest and saving.
 - [[Advanced sets]]: supersets, drop sets, timed and distance sets, and PR attempts.
 - [[Plans and schedules]]: workouts, repeating and weekly schedules, and rest days.

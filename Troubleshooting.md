@@ -28,6 +28,14 @@ A draft started from an older version of a workout shows a notice with **Update 
 
 Timers use the real clock, so they're correct when you return to the app. If the countdown looks stuck, switch away from the app and back once.
 
+## I skipped the welcome or the tour
+
+Nothing is lost. Replay the tour from **Settings → Help → Take the tour**. Change the language and weight unit in **Settings → Preferences**, and pick or build a plan in **Plan**. The welcome itself only appears on a new, empty profile.
+
+## The app is in the wrong language
+
+Open **Settings** (the gear in the header) and change **Language**. **Auto** follows your phone's language and falls back to English.
+
 ## Still stuck?
 
 [Open an issue](https://github.com/mshelio/gym-tracker/issues/new) describing your phone, browser and what happened. Never attach your backup file publicly: it contains your training log.
