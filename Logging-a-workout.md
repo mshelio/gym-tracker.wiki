@@ -1,0 +1,57 @@
+# Logging a workout
+
+## Starting
+
+Tap **Start workout** on Today, or pick another workout with **Switch workout**. The session opens full screen, without the tab bar. Opening the app never starts the clock by itself.
+
+## The top bar
+
+- **The workout clock.** Tap it to pause or resume.
+- **Session options (⋯)**: stop or reset the clock, rest durations (including **Rest between exercises & supersets**), the session date and notes, **Switch workout** and **Discard workout**.
+- **Finish** ends the session and opens the review.
+- **Minimize** keeps the workout running in the background. Today shows it as in progress, and every other screen shows a slim Resume bar.
+
+## Logging sets
+
+Each set row has **weight**, **reps** and **✓**.
+
+- Tap **✓** when a set is done. **Only ticked sets are saved.**
+- Decimal commas work: "72,5" is saved as 72.5.
+- Each exercise shows what you did last time and, when you have history, one weight suggestion that can fill your empty sets.
+- **Copy last sets** fills empty, unticked sets from your previous session. It never overwrites a set you've entered or ticked, and warm-ups stay warm-ups.
+
+### Set options (the set's ⋯)
+
+Set type (warm-up, working or drop), **RIR** (reps in reserve, 0–10), to-failure, a rest override, drop sets, weight steps and **PR attempt**. See [[Advanced sets]].
+
+### Exercise options (the exercise's ⋯)
+
+Swap in an alternative, the weight unit, **Count** (reps, time or distance), supersets, **Muscles worked**, and saving the rest time and weight step as defaults for that exercise.
+
+## Rest timer
+
+Ticking a set starts a rest countdown in a bar at the bottom: **−15s**, **+15s** and **Skip**. Tap the bar for a full-screen timer with pause. Rest times follow this order:
+
+1. a rest time set on that set,
+2. the exercise's rest (this session, then its saved default),
+3. the workout's rest preset,
+4. the default rest time in Settings (90 seconds unless you change it).
+
+The clock and rest timer keep correct time if you lock the phone or switch apps, and they survive a reload.
+
+## Finishing
+
+**Finish** pauses the clock and opens a review. There you can:
+
+- correct the date and add notes,
+- include sets that have reps but no tick (the review tells you how many, with an **Include them** checkbox). If nothing at all is ticked, those sets are included automatically.
+
+Tap **Save session**. A summary shows the session and any new personal records, with your previous best.
+
+## Drafts and safety
+
+Everything you type is saved as a draft straight away. The status in the header shows when it's saved. Closing the app, reloading or losing signal won't lose your sets. If two tabs edit at once, the older one refuses to overwrite newer data and asks you to export and reload.
+
+## Fixing a saved session
+
+**Progress → History**, open the session, **Edit session**. Change the date, notes, weights, reps or sets, then **Save changes**. **Cancel** discards your edits.

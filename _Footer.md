@@ -1,0 +1,1 @@
+Gym Tracker · © 2026 Elio El Hajj · [MIT License](https://github.com/mshelio/gym-tracker/blob/main/LICENSE) · [Open the app](https://mshelio.github.io/gym-tracker/)
