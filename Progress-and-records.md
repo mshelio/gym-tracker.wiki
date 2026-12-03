@@ -6,11 +6,13 @@
 
 A summary in plain words: sessions a week against your plan, your streak or the gap since your last workout, volume compared with the four weeks before, the lift that grew most, one that has levelled off, and the muscles getting the least work. The summary always compares the last four full weeks with the four before.
 
-The **Date range** menu (last 4 weeks, last 12 weeks, last year or all time) and **Filters** (exact dates, a workout or an exercise) sit inside the Training analytics card. They also set Recent strength and Muscle balance below it. On **Lifts**, the range and the exercise picker are inside the lift card.
+The **Date range** menu (last 4 weeks, last 12 weeks, last year or all time) and **Filters** (exact dates, a workout or an exercise) sit under the summary and set everything below them: Training analytics, Recent strength and Muscle balance. On **Lifts**, the range and the exercise picker are inside the lift card.
 
-Each section has a **What these numbers mean** link that defines its terms: a **hard set** is a working set you ticked with at least one rep (warm-ups and drop sets don't count), **volume** is weight × reps added up (shown in kg·reps or lb·reps), and **estimated 1RM** is the most you could probably lift once, worked out from a set's weight and reps. Estimates and changes are rounded to one decimal place.
+**What these numbers mean**, near the end of the page, defines the terms: a **hard set** is a working set you ticked with at least one rep (warm-ups and drop sets don't count), **volume** is weight × reps added up, the total weight you moved, shown in kg or lb, and **estimated 1RM** is the most you could probably lift once, worked out from a set's weight and reps. Estimates and changes are rounded to one decimal place.
 
 The weekly chart shows the average and marks the week in progress. Exact values are always available in a table under each chart.
+
+**Consistency**, at the bottom, shows the last 12 weeks as a grid that starts on a Monday, one row per weekday, with a filled square for each day you trained. It appears once you've logged a session.
 
 ## Lifts and personal records
 
@@ -38,7 +40,7 @@ These are estimates from your log, not measurements of your body.
 
 ## History and calendar
 
-**History** lists every session under month headings that show how many sessions you logged that month. Each row shows its sets and hard sets, with volume in the unit chosen in Settings (before you choose one, the unit most of your sets were logged in). Volume counts weighted rep sets only. When you've logged more than one workout, the **Workout** menu above the list shows the sessions of just one, and the month counts follow it. In a wide window, History is a table with Workout, Date, Sets and Volume columns. Open one to see its sets, or **Edit session** to fix it. Switch to **Calendar** for a month or week view of completed sessions, planned days, rest days and skipped days, with an adherence summary. Days you didn't log are never counted as missed automatically.
+**History** lists every session as a row, with a dot in the workout's colour, under month headings that show how many sessions you logged that month. Each row shows its sets and hard sets, with volume in the unit chosen in Settings (before you choose one, the unit most of your sets were logged in). Volume counts weighted rep sets only. When you've logged more than one workout, the **Workout** menu above the list shows the sessions of just one, and the month counts follow it. In a wide window, History is a table with Workout, Date, Sets and Volume columns. Open one to see its sets, or **Edit session** to fix it. Switch to **Calendar** for a month or week view of completed sessions, planned days, rest days and skipped days, with an adherence summary. Days you didn't log are never counted as missed automatically.
 
 ## Body
 

@@ -18,7 +18,7 @@ The status in the header reads **Saved on this device** after each save. **Setti
 
 **Settings → Data & Backups → Export app data (.json)** saves one file with your sessions, body weight, custom workouts, schedules, schedule progress, drafts and preferences. Keep it somewhere safe, such as a cloud drive or email to yourself.
 
-The app reminds you to back up after 30 days, or after 14 if the browser hasn't promised to keep your data. An in-progress workout never blocks an export.
+Once you've logged three sessions, Today reminds you to back up after 30 days, or after 14 if the browser hasn't promised to keep your data. An in-progress workout never blocks an export.
 
 ## Restoring or moving to a new device
 

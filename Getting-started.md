@@ -16,7 +16,7 @@ A new user sees a short welcome before the app itself. It takes about a minute.
    | **I'll set it up myself** | No plan yet; you build your own workouts in Plan |
 
    The first two are saved as a weekly schedule that starts on the day you set it up, so **Today** opens on a workout and not a rest day. If you're moving from another phone, tap **Restore a backup** here instead.
-4. **The bar is loaded.** Tap **Show me around** for the walkthrough, or **Skip the tour**.
+4. **The bar is loaded.** Tap **Show me around** for the walkthrough, or **Skip the tour**. The count at the top runs from 1 of 4 to 4 of 4, so you know how many screens setup takes.
 
 **Skip setup**, at the top of every screen, goes straight to the app with nothing chosen. Nothing here is permanent: the language and unit are in **Settings**, and plans are in **Plan**.
 
@@ -24,20 +24,15 @@ You only see the welcome on a new, empty profile. If the app already holds sessi
 
 ### The walkthrough
 
-The walkthrough has ten steps and takes about two minutes. Each step switches to a page, rings the part of the screen it describes and explains it in a short card. Two tally marks show how far along you are.
+The walkthrough has five steps and takes about a minute. Each step switches to a page, rings the part of the screen it describes and explains what's there in a short card. A tally mark shows how far along you are.
 
 | Step | Where | What it shows |
 | --- | --- | --- |
-| 1 | **Today** | Your next workout and its Start button, the week strip, body weight and your last session |
-| 2 | **Plan → Schedule** | Weekly plans and repeating sequences, and swapping a day for rest |
-| 3 | **Plan → Workouts** | Building and editing workouts, supersets, and time or distance sets |
-| 4 | **Plan → Exercises** | The list of over 200 exercises, with search, photos and muscles |
-| 5 | **Progress → Overview** | The plain-words summary of your training |
-| 6 | **Progress → Lifts** | Lift charts, best sets, estimated one-rep max and PR attempts |
-| 7 | **Progress → History** | Past sessions as a list or calendar, and the Body tab |
-| 8 | **Settings** | Theme, language, units, rest time and weight suggestions |
-| 9 | **Settings → Your data** | Exporting a backup |
-| 10 | **Today** | What happens when you tap Start |
+| 1 | **Today** | Your next workout and its Start button, and the week above it |
+| 2 | **Plan → Schedule** | How the schedule picks Today's workout, and where Workouts and Exercises are |
+| 3 | **Progress** | The plain-words summary, and where Lifts, History and Body are |
+| 4 | **Settings** | Theme, language, units, rest time, weight suggestions, and where to save a backup |
+| 5 | **Today** | What happens when you tap Start |
 
 **Back** goes back a step, and **Skip tour** or the Escape key ends it. To see it again, open **Settings → Help → Take the tour**.
 ## The three tabs
