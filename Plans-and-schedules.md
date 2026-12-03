@@ -13,7 +13,7 @@ If you edit a workout while a session of it is in progress, the app protects you
 
 ## The exercise encyclopedia
 
-**Plan → Exercises** lists over 200 exercises grouped by the muscle they train most, with photos. Each exercise is one line: its name, main muscle and equipment. Search by name, muscle or equipment, or tap a muscle chip to show only that group. Tap an exercise to open it: you see the muscles it works, a video search link and the photo, and **Edit muscles** changes its main muscle, helper muscles, emphasis and equipment. Your own exercises can be linked to muscles too, so they count in muscle balance and recovery.
+**Plan → Exercises** lists over 200 exercises grouped by the muscle they train most, with photos. Each exercise is one line: its name, main muscle and equipment. Search by name, muscle or equipment, or tap a muscle chip to show only that group. Tap an exercise to open it: you see the muscles it works, a video search link (it opens YouTube in a new tab and needs a connection) and the photo, and **Edit muscles** changes its main muscle, helper muscles, emphasis and equipment. Your own exercises can be linked to muscles too, so they count in muscle balance and recovery.
 
 ## Schedules
 

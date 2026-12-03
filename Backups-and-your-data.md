@@ -12,7 +12,7 @@ That means:
 
 The colour theme and the language are saved on the device too, but they are not part of backups, so set them again on a new device.
 
-The app asks the browser to keep its storage. **Settings → Your data** shows whether that was granted.
+The status in the header reads **Saved on this device** after each save. **Settings → Your data** shows how many sessions, custom workouts and body entries are stored, and whether the browser agreed to keep the app's storage.
 
 ## Exporting a backup
 
@@ -28,6 +28,8 @@ The app reminds you to back up after 30 days, or after 14 if the browser hasn't 
    - **Merge with existing data** combines records by ID. Incoming records replace matching ones, and everything else is kept.
    - **Replace all local app data** deletes local records that aren't in the backup.
 4. Tap **Review and import backup**.
+
+With **Replace**, the first press doesn't import anything. It says how much is on this device now and changes the button to **Replace all data**. Press it again to go ahead. Changing the import mode cancels it.
 
 The whole file is checked before anything is saved. If it's invalid, nothing changes. Backups from every version of the app (v1 to v4) can be imported, and no network connection is needed.
 

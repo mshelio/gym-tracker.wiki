@@ -22,7 +22,7 @@ Each set row has **weight**, **reps** and **✓**.
 - Numbers you type are bold. Lighter numbers in an empty row are what you did last time for that set.
 - **Tap ✓ on an empty row to log last time's numbers** for that set in one tap. A row you've started typing in is never filled for you, and a warm-up stays a warm-up. With no history, ✓ asks for reps first.
 - **Fill from last time** fills all empty, unticked sets from your previous session. It never overwrites a set you've entered or ticked, and warm-ups stay warm-ups. It is switched off for an exercise with no history.
-- **Form video and photo**, under the sets, opens a video search link and the exercise photo.
+- **Form video and photo**, under the sets, opens a video search link and the exercise photo. Video links search YouTube in a new tab and need an internet connection.
 
 ### Set options (the set's ⋯)
 
@@ -50,7 +50,7 @@ The clock and rest timer keep correct time if you lock the phone or switch apps,
 - correct the date and add notes,
 - include sets that have reps but no tick (the review tells you how many, with an **Include them** checkbox). If nothing at all is ticked, those sets are included automatically.
 
-Tap **Save session**. A summary under a loaded barbell shows the session and any new personal records, with your previous best.
+Tap **Save session**. The summary opens with a loaded barbell. New personal records come first, each with your previous best, then the session's totals.
 
 ## Drafts and safety
 

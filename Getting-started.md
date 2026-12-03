@@ -50,6 +50,12 @@ The walkthrough has ten steps and takes about two minutes. Each step switches to
 
 **Settings** is the gear in the header. Tap it again to go back to where you were.
 
+Before you've logged anything, each tab tells you what to do next instead of showing an empty page:
+
+- **Today** suggests a full-body workout (5 basic exercises, about 40 minutes) with a **Start with Full body** button.
+- **Plan** explains what a schedule is for, with **Set up a schedule** and **Browse workouts**. You don't need a schedule to train.
+- **Progress** says **Nothing to chart yet** and has a **Go to Today** button. Charts appear after your first saved session.
+
 ## Your first workout
 
 1. Open **Today**. If you picked a plan in the welcome, your first workout is already there. If you skipped it, pick a starter: a full-body workout is suggested if you're new, and **More ways to start** lists the others. You can also choose **Create my own workout**.
