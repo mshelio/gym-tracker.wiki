@@ -5,7 +5,7 @@
 A new user sees a short welcome before the app itself. It takes about a minute.
 
 1. **Choose your language.** Tap English, Français or العربية. The screen translates straight away, and Arabic switches to a right-to-left layout.
-2. **How do you weigh your lifts?** Tap the kilogram plate or the pound plate. Your sets and body weight use this unit, and you can still switch any single exercise later.
+2. **Metric or imperial?** Tap the 20 kg plate for metric (kilograms and meters) or the 45 lb plate for imperial (pounds and yards). Weights, distances and body weight use these units, and you can change them later in Settings.
 3. **How do you want to start?** Pick a plan:
 
    | Choice | What you get |
@@ -71,7 +71,7 @@ In **Settings → Preferences**:
 
 - **Appearance**: Auto (follows your phone), Light or Dark.
 - **Language**: Auto (follows your phone), English, Français or العربية. Exercise and workout names stay as they are.
-- **Default weight unit**: kg or lb for new sessions. Sets you've already logged keep their units.
+- **Units**: metric (kg, m) or imperial (lb, yd) for new workouts and new distance exercises. Sets you've already logged keep their units.
 - **Default rest time**: from 30 seconds to 5 minutes.
 - **Show progression suggestions**: turn the weight suggestions on or off.
 

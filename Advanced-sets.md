@@ -23,9 +23,9 @@ A drop set continues straight after a working set at a lower weight.
 Some exercises aren't counted in reps. In the workout editor, or in the exercise's ⋯ menu, set **Count** to:
 
 - **Time (seconds)** for planks, hangs and holds. Each set gets a start button that times the hold for you.
-- **Distance (meters)** for carries, sled pushes and cardio.
+- **Distance (meters)** or **Distance (yards)** for carries, sled pushes and cardio. Your unit system's choice is listed first. When last time was logged in the other unit, its numbers are converted.
 
-These sets show up in your history and records as seconds or meters. They're left out of estimated 1RM, volume and progression suggestions, which only make sense for reps.
+These sets show up in your history and records as seconds, meters or yards. They're left out of estimated 1RM, volume and progression suggestions, which only make sense for reps.
 
 ## PR attempts
 

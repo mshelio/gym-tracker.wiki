@@ -20,14 +20,14 @@ An exercise has a `name`, a `unit` (`kg` or `lb`), an optional stable `exerciseI
 
 | Field | Meaning |
 | --- | --- |
-| `w`, `r` | Weight and amount. `r` is reps, or seconds or meters when the exercise's `measure` is `time` or `distance` |
+| `w`, `r` | Weight and amount. `r` is reps, or seconds, or meters or yards when the exercise's `measure` is `time` or `distance` |
 | `type` | `working`, `warmup` or `drop` |
 | `completed`, `completedAt` | Whether it was ticked, and when |
 | `rir` | Reps in reserve, 0–10, optional |
 | `restSeconds` | Rest override |
 | `prAttempt` | Marked as a PR attempt (v1.4.0) |
 
-Optional exercise fields: `measure` (`reps`, `time`, `distance`; v1.4.0). Custom workout rows can carry `supersetNext: true` to link to the next row (v1.4.0). Exercise defaults can carry `dropPercent` (5–50) and `dropCount` (1–3).
+Optional exercise fields: `measure` (`reps`, `time`, `distance`; v1.4.0) and `distanceUnit` (`m` or `yd`; absent means meters; after v1.5.0). Distance amounts are stored as entered and never converted. Custom workout rows can carry `supersetNext: true` to link to the next row (v1.4.0). Exercise defaults can carry `dropPercent` (5–50) and `dropCount` (1–3).
 
 ## Schedules
 

@@ -8,7 +8,7 @@ Tap **Start workout** on Today, or pick another workout with **Switch workout**.
 
 - **The workout clock.** Tap it to pause or resume. Its icon shows what a tap does: two bars while it runs, a play triangle while it's paused.
 - **Session options** (the sliders icon next to **Finish**): stop or reset the clock, rest durations (including **Rest between exercises & supersets**), the session date and notes, **Switch workout** and **Discard workout**.
-- **Finish** ends the session and opens the review. Once every set is ticked, **All sets done** also appears under the last exercise with **Finish and review**, so you don't have to reach back to the top.
+- **Finish** ends the session and opens the review. If a set needs fixing, Finish names it ("Check Barbell row set 1: …") and takes you to it. Once every set is ticked, **All sets done** also appears under the last exercise with **Finish and review**, so you don't have to reach back to the top.
 - **Minimize** keeps the workout running in the background. Today shows it as in progress, and every other screen shows a slim Resume bar.
 - **The barbell** under the top bar is your progress. It has one plate per exercise, and each plate fills as you tick that exercise's sets. The plate for the exercise you're on is outlined.
 
@@ -23,6 +23,7 @@ Each set row has **weight**, **reps** and **✓**.
 - Each exercise shows what you did last time and, when you have history, one weight suggestion that can fill your empty sets.
 - Numbers you type are bold. Lighter numbers in an empty row are what you did last time for that set.
 - **Tap ✓ on an empty row to log last time's numbers** for that set in one tap. A row you've started typing in is never filled for you, and a warm-up stays a warm-up. With no history, ✓ asks for reps first.
+- **When a set can't be logged**, the reason appears under that row and the field is outlined: for example "Reps must be a whole number, 1 or more." Typing a correction clears it. A weight far heavier than anything you've logged for that lift is questioned once; tick again to log it anyway.
 - **Fill from last time** fills all empty, unticked sets from your previous session. It never overwrites a set you've entered or ticked, and warm-ups stay warm-ups. It is switched off for an exercise with no history.
 - **Form video and photo**, under the sets, opens a video search link and the exercise photo. Video links search YouTube in a new tab and need an internet connection.
 
