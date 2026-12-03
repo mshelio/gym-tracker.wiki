@@ -18,7 +18,10 @@ Each set row has **weight**, **reps** and **✓**.
 - Tap **✓** when a set is done. **Only ticked sets are saved.**
 - Decimal commas work: "72,5" is saved as 72.5.
 - Each exercise shows what you did last time and, when you have history, one weight suggestion that can fill your empty sets.
-- **Copy last sets** fills empty, unticked sets from your previous session. It never overwrites a set you've entered or ticked, and warm-ups stay warm-ups.
+- Numbers you type are bold. Lighter numbers in an empty row are what you did last time for that set.
+- **Tap ✓ on an empty row to log last time's numbers** for that set in one tap. A row you've started typing in is never filled for you, and a warm-up stays a warm-up. With no history, ✓ asks for reps first.
+- **Fill from last time** fills all empty, unticked sets from your previous session. It never overwrites a set you've entered or ticked, and warm-ups stay warm-ups. It is switched off for an exercise with no history.
+- **Form video and photo**, under the sets, opens a video search link and the exercise photo.
 
 ### Set options (the set's ⋯)
 
