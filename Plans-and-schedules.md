@@ -6,13 +6,14 @@ A workout is a list of exercises with sets, a rep range and rest. In **Plan**:
 
 - **+ New workout** creates one. Search the exercise list as you type, or enter any name.
 - Each exercise row can be linked to the next for a superset, and can count reps, time or distance. See [[Advanced sets]].
+- **Plan → Workouts** lists the workouts your active schedule uses first, under **In your schedule**, and the rest under **Other workouts**.
 - The starter workouts are a good base to edit. If you chose **Full body** or **Upper and lower** in the welcome, those workouts and their weekly schedule are already here, and you can change any of them.
 
 If you edit a workout while a session of it is in progress, the app protects your draft by working on a copy. A draft from an older version of a workout shows a notice with **Update to current template**, which keeps every set you've entered.
 
 ## The exercise encyclopedia
 
-**Plan → Exercises** lists over 200 exercises grouped by the muscle they train most, with photos. Search by name, muscle or equipment. Open any exercise to edit its main muscle, helper muscles, emphasis and equipment. Your own exercises can be linked to muscles too, so they count in muscle balance and recovery.
+**Plan → Exercises** lists over 200 exercises grouped by the muscle they train most, with photos. Each exercise is one line: its name, main muscle and equipment. Search by name, muscle or equipment, or tap a muscle chip to show only that group. Tap an exercise to open it: you see the muscles it works, a video search link and the photo, and **Edit muscles** changes its main muscle, helper muscles, emphasis and equipment. Your own exercises can be linked to muscles too, so they count in muscle balance and recovery.
 
 ## Schedules
 

@@ -44,7 +44,7 @@ The walkthrough has ten steps and takes about two minutes. Each step switches to
 
 | Tab | Answers | What's there |
 | --- | --- | --- |
-| **Today** | What do I do now? | This week, the next workout with **Start** or **Resume**, body weight and your last session |
+| **Today** | What do I do now? | This week, the next workout with **Start** or **Resume** on a card marked with the day's plate, body weight and your last session |
 | **Plan** | How do I train? | Your schedule, your workouts and the exercise encyclopedia |
 | **Progress** | How am I doing? | A summary, lifts and records, muscle balance and recovery, history and the calendar, body weight |
 

@@ -36,6 +36,10 @@ Nothing is lost. Replay the tour from **Settings → Help → Take the tour**. C
 
 Open **Settings** (the gear in the header) and change **Language**. **Auto** follows your phone's language and falls back to English.
 
+## The text is too small
+
+Pinch to zoom anywhere in the app, as on any web page.
+
 ## Still stuck?
 
 [Open an issue](https://github.com/mshelio/gym-tracker/issues/new) describing your phone, browser and what happened. Never attach your backup file publicly: it contains your training log.

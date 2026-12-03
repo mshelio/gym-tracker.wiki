@@ -34,7 +34,7 @@ These are estimates from your log, not measurements of your body.
 
 ## History and calendar
 
-**History** lists every session. Open one to see its sets, or **Edit session** to fix it. Switch to **Calendar** for a month or week view of completed sessions, planned days, rest days and skipped days, with an adherence summary. Days you didn't log are never counted as missed automatically.
+**History** lists every session under month headings that show how many sessions you logged that month. Open one to see its sets, or **Edit session** to fix it. Switch to **Calendar** for a month or week view of completed sessions, planned days, rest days and skipped days, with an adherence summary. Days you didn't log are never counted as missed automatically.
 
 ## Body
 

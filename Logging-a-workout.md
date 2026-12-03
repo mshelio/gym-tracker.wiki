@@ -10,6 +10,7 @@ Tap **Start workout** on Today, or pick another workout with **Switch workout**.
 - **Session options (⋯)**: stop or reset the clock, rest durations (including **Rest between exercises & supersets**), the session date and notes, **Switch workout** and **Discard workout**.
 - **Finish** ends the session and opens the review.
 - **Minimize** keeps the workout running in the background. Today shows it as in progress, and every other screen shows a slim Resume bar.
+- **The barbell** under the top bar is your progress. It has one plate per exercise, and each plate fills as you tick that exercise's sets. The plate for the exercise you're on is outlined.
 
 ## Logging sets
 
@@ -49,7 +50,7 @@ The clock and rest timer keep correct time if you lock the phone or switch apps,
 - correct the date and add notes,
 - include sets that have reps but no tick (the review tells you how many, with an **Include them** checkbox). If nothing at all is ticked, those sets are included automatically.
 
-Tap **Save session**. A summary shows the session and any new personal records, with your previous best.
+Tap **Save session**. A summary under a loaded barbell shows the session and any new personal records, with your previous best.
 
 ## Drafts and safety
 
