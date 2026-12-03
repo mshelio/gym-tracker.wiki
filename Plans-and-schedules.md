@@ -6,7 +6,7 @@ A workout is a list of exercises with sets, a rep range and rest. In **Plan**:
 
 - **+ New workout** creates one. Search the exercise list as you type, or enter any name.
 - Each exercise row can be linked to the next for a superset, and can count reps, time or distance. See [[Advanced sets]].
-- **Plan → Workouts** lists the workouts your active schedule uses first, under **In your schedule**, and the rest under **Other workouts**.
+- **Plan → Workouts** lists the workouts your active schedule uses first, under **In your schedule**, and the rest under **Other workouts**. A dot in the workout's colour marks its type.
 - The starter workouts are a good base to edit. If you chose **Full body** or **Upper and lower** in the welcome, those workouts and their weekly schedule are already here, and you can change any of them.
 
 If you edit a workout while a session of it is in progress, the app protects your draft by working on a copy. A draft from an older version of a workout shows a notice with **Update to current template**, which keeps every set you've entered.
@@ -17,7 +17,7 @@ If you edit a workout while a session of it is in progress, the app protects you
 
 ## Schedules
 
-In **Plan → Manage schedules**, choose one of two kinds:
+**Plan → Schedule** shows each day or step of the active schedule. Tap a row to edit the week or sequence. **Manage schedules**, under the plan, is where you add, switch or delete schedules. There are two kinds:
 
 - **Repeating sequence:** workouts in order, with rest days wherever you like, for example Push → Pull → Legs → Rest. Saving the scheduled workout moves you to the next step; logging a different workout doesn't. **Mark rest complete** moves past a rest day.
 - **Weekly plan:** a workout or rest for each day, Monday to Sunday. The plan follows your phone's calendar, so logging doesn't move it.

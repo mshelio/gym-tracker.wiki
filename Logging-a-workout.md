@@ -6,13 +6,15 @@ Tap **Start workout** on Today, or pick another workout with **Switch workout**.
 
 ## The top bar
 
-- **The workout clock.** Tap it to pause or resume.
-- **Session options (⋯)**: stop or reset the clock, rest durations (including **Rest between exercises & supersets**), the session date and notes, **Switch workout** and **Discard workout**.
-- **Finish** ends the session and opens the review.
+- **The workout clock.** Tap it to pause or resume. Its icon shows what a tap does: two bars while it runs, a play triangle while it's paused.
+- **Session options** (the sliders icon next to **Finish**): stop or reset the clock, rest durations (including **Rest between exercises & supersets**), the session date and notes, **Switch workout** and **Discard workout**.
+- **Finish** ends the session and opens the review. Once every set is ticked, **All sets done** also appears under the last exercise with **Finish and review**, so you don't have to reach back to the top.
 - **Minimize** keeps the workout running in the background. Today shows it as in progress, and every other screen shows a slim Resume bar.
 - **The barbell** under the top bar is your progress. It has one plate per exercise, and each plate fills as you tick that exercise's sets. The plate for the exercise you're on is outlined.
 
 ## Logging sets
+
+Each exercise is a card that opens and closes. A closed card shows a chevron and how many sets are done, and the count turns dark once you've started that exercise. In a wide window, the cards sit in two columns.
 
 Each set row has **weight**, **reps** and **✓**.
 
@@ -24,11 +26,11 @@ Each set row has **weight**, **reps** and **✓**.
 - **Fill from last time** fills all empty, unticked sets from your previous session. It never overwrites a set you've entered or ticked, and warm-ups stay warm-ups. It is switched off for an exercise with no history.
 - **Form video and photo**, under the sets, opens a video search link and the exercise photo. Video links search YouTube in a new tab and need an internet connection.
 
-### Set options (the set's ⋯)
+### Set options (the set's ⋮)
 
 Set type (warm-up, working or drop), **RIR** (reps in reserve, 0–10), to-failure, a rest override, drop sets, weight steps and **PR attempt**. See [[Advanced sets]].
 
-### Exercise options (the exercise's ⋯)
+### Exercise options (the exercise's **Options** button)
 
 Swap in an alternative, the weight unit, **Count** (reps, time or distance), supersets, **Muscles worked**, and saving the rest time and weight step as defaults for that exercise.
 

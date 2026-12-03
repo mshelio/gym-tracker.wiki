@@ -34,7 +34,7 @@ The app checks for new versions on its own. To check straight away:
 
 The app reloads into the new version. Your workouts and drafts are untouched. If a workout is still saving, the app asks you to wait so nothing is lost.
 
-**Installed version** under App updates shows which build you're running.
+**Version** under App updates shows the release you're running, with its build code underneath.
 
 > **iPhone note:** versions before v1.4.0 could look like they updated without changing anything. If you're on an older build, close the app completely (swipe it away) and reopen it once or twice. From v1.4.0 on, **Update now** works directly.
 

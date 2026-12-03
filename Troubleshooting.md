@@ -2,7 +2,7 @@
 
 ## "Update now" didn't change anything (iPhone)
 
-Builds before v1.4.0 could reinstall the old files. Close the app completely (swipe it away from the app switcher), reopen it, and repeat once if needed. Then check **Settings → App updates → Installed version**. From v1.4.0 on, updates install directly.
+Builds before v1.4.0 could reinstall the old files. Close the app completely (swipe it away from the app switcher), reopen it, and repeat once if needed. Then check **Settings → App updates → Version**. From v1.4.0 on, updates install directly.
 
 ## The app shows an old version
 
